@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cute California to Egypt time converter with live clocks">
+  <title>California ↔ Egypt Time Converter 🌴🏛️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="floating-elements" aria-hidden="true">
+    <span class="floater" style="--delay:0s;--x:10%;--size:2rem;">🌴</span>
+    <span class="floater" style="--delay:2s;--x:25%;--size:1.5rem;">⭐</span>
+    <span class="floater" style="--delay:4s;--x:40%;--size:1.8rem;">🏛️</span>
+    <span class="floater" style="--delay:1s;--x:55%;--size:2.2rem;">☀️</span>
+    <span class="floater" style="--delay:3s;--x:70%;--size:1.6rem;">🌙</span>
+    <span class="floater" style="--delay:5s;--x:85%;--size:2rem;">✨</span>
+    <span class="floater" style="--delay:2.5s;--x:15%;--size:1.4rem;">🐪</span>
+    <span class="floater" style="--delay:3.5s;--x:90%;--size:1.7rem;">🌊</span>
+  </div>
+  <div class="container">
+    <header class="header" id="header">
+      <h1>🌴 California ↔ Egypt 🏛️</h1>
+      <p class="subtitle">Time Converter</p>
+    </header>
+    <section class="live-clocks" id="live-clocks">
+      <div class="clock-card california" id="ca-card">
+        <div class="clock-emoji">🌴🌊</div>
+        <h2>California</h2>
+        <p class="timezone-label">Pacific Time</p>
+        <div class="clock-display" id="ca-time">--:--:-- --</div>
+        <div class="clock-date" id="ca-date">Loading...</div>
+      </div>
+      <div class="clock-separator">
+        <div class="separator-icon" id="time-diff-badge"><span id="time-diff">+9h</span></div>
+        <div class="separator-arrow">→</div>
+      </div>
+      <div class="clock-card egypt" id="eg-card">
+        <div class="clock-emoji">🏛️🐪</div>
+        <h2>Egypt</h2>
+        <p class="timezone-label">Eastern European Time</p>
+        <div class="clock-display" id="eg-time">--:--:-- --</div>
+        <div class="clock-date" id="eg-date">Loading...</div>
+      </div>
+    </section>
+    <section class="converter-section" id="converter-section">
+      <h2 class="section-title">🕐 Convert Any Time</h2>
+      <div class="converter-card" id="converter-card">
+        <div class="converter-direction">
+          <button class="direction-btn active" id="btn-ca-to-eg" data-direction="ca-to-eg">🌴 CA → EG 🏛️</button>
+          <button class="direction-btn" id="btn-eg-to-ca" data-direction="eg-to-ca">🏛️ EG → CA 🌴</button>
+        </div>
+        <div class="converter-inputs">
+          <div class="input-group">
+            <label for="input-time" class="input-label" id="input-label">Enter California Time</label>
+            <input type="time" id="input-time" class="time-input" value="12:00">
+          </div>
+          <div class="input-group">
+            <label for="input-date" class="input-label">Date (optional)</label>
+            <input type="date" id="input-date" class="time-input">
+          </div>
+          <button class="convert-btn" id="convert-btn">Convert ✨</button>
+        </div>
+        <div class="result-card hidden" id="result-card">
+          <div class="result-from" id="result-from">
+            <span class="result-emoji" id="result-from-emoji">🌴</span>
+            <div>
+              <p class="result-label" id="result-from-label">California</p>
+              <p class="result-time" id="result-from-time">12:00 PM</p>
+              <p class="result-date" id="result-from-date"></p>
+            </div>
+          </div>
+          <div class="result-arrow">→</div>
+          <div class="result-to" id="result-to">
+            <span class="result-emoji" id="result-to-emoji">🏛️</span>
+            <div>
+              <p class="result-label" id="result-to-label">Egypt</p>
+              <p class="result-time" id="result-to-time">9:00 PM</p>
+              <p class="result-date" id="result-to-date"></p>
+            </div>
+          </div>
+          <div class="day-diff-note hidden" id="day-diff-note">📅 <span id="day-diff-text">Next day</span></div>
+        </div>
+      </div>
+    </section>
+    <section class="quick-ref" id="quick-reference">
+      <h2 class="section-title">⚡ Quick Reference</h2>
+      <div class="ref-grid" id="ref-grid"></div>
+    </section>
+    <footer class="footer" id="footer">
+      <p>Made with 💖 | Auto-adjusts for Daylight Saving Time 🌞</p>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
